@@ -3,6 +3,16 @@ from urllib.parse import urlparse
 import os
 from concurrent.futures import ThreadPoolExecutor,as_completed
 from scanner import load_wordlist, count_wordlist
+print(r"""
+████  █████  ████  █   █   ███   █   █  █   █
+█   █   █    █   █ █   █  █   █  █   █  █  █
+█   █   █    ████  █████  █████  █ █ █  ███
+█   █   █    █ █   █   █  █   █  ██ ██  █  █
+████  █████  █  ██ █   █  █   █  █   █  █   █
+
+             DIRECTORY ENUMERATION TOOL
+                       v1.0
+""")
 
 Target = input("Enter url: ").strip()
 parsed = urlparse(Target)
